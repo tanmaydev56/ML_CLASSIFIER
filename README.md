@@ -16,9 +16,9 @@ Please fill out the details below carefully.
 
 | S.No | Name         | Registration No. | VIT Email ID         | Personal Email ID  | Mobile No.  | 
 |------|--------------|------------------|----------------------|--------------------|-------------|
-| 1    |              |                  |                      |                    |             |
-| 2    |              |                  |                      |                    |             |
-| 3    |              |                  |                      |                    |             |
+| 1    | Tanmay sharma|   22BCE3278      |   tanmay.sharma2022a@vitstudent.ac.in|    tanmaysharma763@gmail.com  |    8529297450 |
+| 2    | Sridurga A   |   22BDS0429     |sridurga.a2022@vitstudent.ac.in|    sridurgavit@gmail.com| 8148182630|
+| 3    | Lavanya Kushmakar|  22BCE0038  |     lavanya.kushmakar2022@vitstudent.ac.in|   klavanya2112@gmail.com |    91 83027 89033|
 
 ---
 
